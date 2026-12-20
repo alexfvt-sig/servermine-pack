@@ -5,9 +5,9 @@
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "launcher": {
-    "version": "1.0.0",
-    "size": 11793920,
-    "sha256": "aeea422309b90a724fda033a7bf4e52193082507054c3a7b03fbf4e91305e9f9"
+    "version": "1.1.0",
+    "size": 12154368,
+    "sha256": "d7e88a174830187d11a5b3eeda4a502b58f5c57a7cdf8b23dd5c7fb42ac3bc35"
   },
   "notes": [
     "16 шахт с отдельными рудами",
