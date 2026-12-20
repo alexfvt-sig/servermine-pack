@@ -1,0 +1,235 @@
+{
+  "schema": 1,
+  "version": "1.0.0",
+  "tag": "v1.0.0",
+  "minecraft": "1.21.1",
+  "neoforge": "21.1.268",
+  "launcher": {
+    "version": "1.0.0",
+    "size": 11793920,
+    "sha256": "aeea422309b90a724fda033a7bf4e52193082507054c3a7b03fbf4e91305e9f9"
+  },
+  "notes": [
+    "16 шахт с отдельными рудами",
+    "6 водоёмов и коллекция улова",
+    "Рунный стол и заточка до +12"
+  ],
+  "files": [
+    {
+      "path": "config/aquaculture-common.toml",
+      "asset": "config--aquaculture-common.toml",
+      "size": 778,
+      "sha256": "b5805e0e6a35341450eea445ca9bee85130afcd7207c3ca1d3c1bd1b2bf386fc",
+      "title": "Настройки · aquaculture-common.toml"
+    },
+    {
+      "path": "config/farmersdelight-common.toml",
+      "asset": "config--farmersdelight-common.toml",
+      "size": 3828,
+      "sha256": "e1d560875a7b7f1a617cebe78268a9c0e6b60eeecdc5c5d46ef2eda2ec65e0ef",
+      "title": "Настройки · farmersdelight-common.toml"
+    },
+    {
+      "path": "config/simplyswords/compatibility.toml",
+      "asset": "config--simplyswords--compatibility.toml",
+      "size": 12257,
+      "sha256": "96344b5d702c7907c545fd87b67c97e9088c06cf5215801d430dedaf3c37cabd",
+      "title": "Настройки · simplyswords/compatibility.toml"
+    },
+    {
+      "path": "config/simplyswords/general.toml",
+      "asset": "config--simplyswords--general.toml",
+      "size": 905,
+      "sha256": "b4ae6fb5a48551fd4ebeac396adf761ef66bef433990e8ec4e90ff16610a7606",
+      "title": "Настройки · simplyswords/general.toml"
+    },
+    {
+      "path": "config/simplyswords/loot.toml",
+      "asset": "config--simplyswords--loot.toml",
+      "size": 1349,
+      "sha256": "e8075fdde466f8c5218286e735a4fb1cfa3bb2966a2dee43255f2eeea189940e",
+      "title": "Настройки · simplyswords/loot.toml"
+    },
+    {
+      "path": "config/simplytooltips/config.toml",
+      "asset": "config--simplytooltips--config.toml",
+      "size": 360,
+      "sha256": "f95c5f35ec01b31f9a612c5991da819a11b6508ad3b5d2400cc0dc6fd77a4b67",
+      "title": "Настройки · simplytooltips/config.toml"
+    },
+    {
+      "path": "mods/Aquaculture-1.21.1-2.7.22.jar",
+      "asset": "Aquaculture-1.21.1-2.7.22.jar",
+      "size": 608905,
+      "sha256": "d77cc93b1285e16c2e8dae27565e96c86fbcaec811904b9cdc23a9fc379585ad",
+      "url": "https://cdn.modrinth.com/data/Vl1uNAuy/versions/EVDXfAI9/Aquaculture-1.21.1-2.7.22.jar",
+      "title": "Aquaculture 2"
+    },
+    {
+      "path": "mods/FarmersDelight-1.21.1-1.3.4.jar",
+      "asset": "FarmersDelight-1.21.1-1.3.4.jar",
+      "size": 3160490,
+      "sha256": "139ad7696462c89c03eea463f805abffa552526c5dadaadae221dd9624cb197c",
+      "url": "https://cdn.modrinth.com/data/R2OftAxM/versions/XTVZDOol/FarmersDelight-1.21.1-1.3.4.jar",
+      "title": "Farmer's Delight"
+    },
+    {
+      "path": "mods/SimplyTooltips-neoforge-0.1.5.jar",
+      "asset": "SimplyTooltips-neoforge-0.1.5.jar",
+      "size": 5512986,
+      "sha256": "fdac367da1c5243ac5225f00f831b786817452ee9fa6a7f4acd99ec819b0f2b7",
+      "url": "https://cdn.modrinth.com/data/6avVoBVB/versions/Zb6dytvm/SimplyTooltips-neoforge-0.1.5.jar",
+      "title": "Simply Tooltips"
+    },
+    {
+      "path": "mods/architectury-13.0.12-neoforge.jar",
+      "asset": "architectury-13.0.12-neoforge.jar",
+      "size": 584731,
+      "sha256": "aa558d884c9d35399bf5471e042d6be30c32e4a1cf0a5d06a4480ad49dba3ac0",
+      "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/xGfBrBzj/architectury-13.0.12-neoforge.jar",
+      "title": "Architectury API"
+    },
+    {
+      "path": "mods/assortedlib-neoforge-1.21.1-21.1.0.1.jar",
+      "asset": "assortedlib-neoforge-1.21.1-21.1.0.1.jar",
+      "size": 1085430,
+      "sha256": "cdb61f01390f7337343f620dd71d261ec7a11637009ac29e954f5e6d9c108cd9",
+      "url": "https://cdn.modrinth.com/data/KkmxwW72/versions/B5guvAnG/assortedlib-neoforge-1.21.1-21.1.0.1.jar",
+      "title": "Assorted Lib"
+    },
+    {
+      "path": "mods/assortedores-neoforge-1.21.1-21.1.0.0.jar",
+      "asset": "assortedores-neoforge-1.21.1-21.1.0.0.jar",
+      "size": 519723,
+      "sha256": "59ba97e7fddf1e531680ecc08138dc28fb582ed7237f06aaa3b9553e0e7574bc",
+      "url": "https://cdn.modrinth.com/data/qmhuHSjD/versions/hgH7FPY8/assortedores-neoforge-1.21.1-21.1.0.0.jar",
+      "title": "Assorted Ores"
+    },
+    {
+      "path": "mods/ferritecore-7.0.2-neoforge.jar",
+      "asset": "ferritecore-7.0.2-neoforge.jar",
+      "size": 118911,
+      "sha256": "235e2081dfe050d7642b0d432a786668f079168505ba5d6bf0ec70c962a36539",
+      "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/CnpoQxCx/ferritecore-7.0.2-neoforge.jar",
+      "title": "FerriteCore"
+    },
+    {
+      "path": "mods/fzzy_config-0.7.7+fix1+1.21+neoforge.jar",
+      "asset": "fzzy_config-0.7.7+fix1+1.21+neoforge.jar",
+      "size": 2392720,
+      "sha256": "414782aba00502349da192c1affcd4cbaf653119ec26605453f1b0690b3f8cc5",
+      "url": "https://cdn.modrinth.com/data/hYykXjDp/versions/jRuOkBAG/fzzy_config-0.7.7%2Bfix1%2B1.21%2Bneoforge.jar",
+      "title": "Fzzy Config"
+    },
+    {
+      "path": "mods/jei-1.21.1-neoforge-19.76.1.484.jar",
+      "asset": "jei-1.21.1-neoforge-19.76.1.484.jar",
+      "size": 7104181,
+      "sha256": "792672a26e6f301916d2e234ca90311a3d9bc4ca2681fb2e4b967b07a97f0554",
+      "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/Eynzc0hl/jei-1.21.1-neoforge-19.76.1.484.jar",
+      "title": "Just Enough Items (JEI)"
+    },
+    {
+      "path": "mods/kotlinforforge-5.13.0-all.jar",
+      "asset": "kotlinforforge-5.13.0-all.jar",
+      "size": 7364729,
+      "sha256": "1aa52c3e992d8ee4d1b9e9bdb0c62bf7ad03845195136d63f312ade6f30809de",
+      "url": "https://cdn.modrinth.com/data/ordsPcFz/versions/9ZlVvei8/kotlinforforge-5.13.0-all.jar",
+      "title": "Kotlin for Forge"
+    },
+    {
+      "path": "mods/mezz_config-1.21.1-neoforge-0.7.6-standalone.jar",
+      "asset": "mezz_config-1.21.1-neoforge-0.7.6-standalone.jar",
+      "size": 347841,
+      "sha256": "f84cc83e968e7b7afd024eff0d2281249a81c0d7940554f3499188648f92d5b5",
+      "url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/SRjy4ICI/mezz_config-1.21.1-neoforge-0.7.6-standalone.jar",
+      "title": "MezzConfig"
+    },
+    {
+      "path": "mods/serv_fishing-1.0.0.jar",
+      "asset": "serv_fishing-1.0.0.jar",
+      "size": 106348,
+      "sha256": "00de5c348d0e2158300ea98d1dde8b922553cce6510cf35e9f44969c8642daec",
+      "title": "Рыбалка"
+    },
+    {
+      "path": "mods/serv_forge-1.0.0.jar",
+      "asset": "serv_forge-1.0.0.jar",
+      "size": 26966,
+      "sha256": "c11707c721685328fdf9825e67360c4f6c282f3ea7f57232e10d7ddfb45eaa0a",
+      "title": "Кузница"
+    },
+    {
+      "path": "mods/serv_mineshop-1.0.0.jar",
+      "asset": "serv_mineshop-1.0.0.jar",
+      "size": 148354,
+      "sha256": "fb5021626de593efa208e3464b860d434ac9ca95ea9e041e79f8106a70028cd0",
+      "title": "Шахты"
+    },
+    {
+      "path": "mods/serv_money-1.0.0.jar",
+      "asset": "serv_money-1.0.0.jar",
+      "size": 4685,
+      "sha256": "41dfac03ac9c2689d1f94abacc03cbc13e6d33ed8250473cc3090ea06542647d",
+      "title": "Экономика"
+    },
+    {
+      "path": "mods/serv_pets-1.0.0.jar",
+      "asset": "serv_pets-1.0.0.jar",
+      "size": 15795,
+      "sha256": "a63c08cf7a96a011383a86f669267aeca97d059144daed7311e773a0b890d333",
+      "title": "Питомцы"
+    },
+    {
+      "path": "mods/serv_skills-1.0.0.jar",
+      "asset": "serv_skills-1.0.0.jar",
+      "size": 35650,
+      "sha256": "70d6ecb1596d6011f58a3d46a180200344f2b7d55251c8fcb0bcf6463f37f214",
+      "title": "Навыки"
+    },
+    {
+      "path": "mods/serv_stats-1.0.0.jar",
+      "asset": "serv_stats-1.0.0.jar",
+      "size": 38937,
+      "sha256": "b7b62a16a08745dfa45e47d859f1b6bd367f50b06ead7f19b1ee43548a1059f5",
+      "title": "Характеристики"
+    },
+    {
+      "path": "mods/serv_trade-1.0.0.jar",
+      "asset": "serv_trade-1.0.0.jar",
+      "size": 21085,
+      "sha256": "c93e11f1931516f67a5778cc42882103b8a0d0317f76193b426ad4536026b1c6",
+      "title": "Торговля"
+    },
+    {
+      "path": "mods/serv_ui-1.0.0.jar",
+      "asset": "serv_ui-1.0.0.jar",
+      "size": 9550135,
+      "sha256": "593b8656617d42ab63397d5d86b12e7a870bc5455b4c0db03d253bd70af7cb78",
+      "title": "Игровое меню"
+    },
+    {
+      "path": "mods/servlib-1.0.0.jar",
+      "asset": "servlib-1.0.0.jar",
+      "size": 30897,
+      "sha256": "8c011bedc91b1d3c4d559b6bab7b1c017ed809e78d000b416f9f3abdbb9569d0",
+      "title": "Библиотека SERV"
+    },
+    {
+      "path": "mods/simplyswords-neoforge-1.70.2-1.21.1.jar",
+      "asset": "simplyswords-neoforge-1.70.2-1.21.1.jar",
+      "size": 16282660,
+      "sha256": "5e75bd66ea489079d60c9c1ed98762550fbc0bee88cd7af399f17bbeb56608c3",
+      "url": "https://cdn.modrinth.com/data/bK3Ubu9p/versions/nS0Yahr5/simplyswords-neoforge-1.70.2-1.21.1.jar",
+      "title": "Simply Swords"
+    },
+    {
+      "path": "mods/sodium-neoforge-0.6.13+mc1.21.1.jar",
+      "asset": "sodium-neoforge-0.6.13+mc1.21.1.jar",
+      "size": 1162994,
+      "sha256": "7acd7af2ef75ec883a6872c17494ead65e38025151eb08a1d60e36d34377f403",
+      "url": "https://cdn.modrinth.com/data/AANobbMI/versions/Pb3OXVqC/sodium-neoforge-0.6.13%2Bmc1.21.1.jar",
+      "title": "Sodium"
+    }
+  ]
+}
