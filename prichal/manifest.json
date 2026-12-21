@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "1.1.0",
-  "tag": "v1.1.0",
+  "version": "1.2.0",
+  "tag": "v1.2.0",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "launcher": {
@@ -10,10 +10,10 @@
     "sha256": "d7e88a174830187d11a5b3eeda4a502b58f5c57a7cdf8b23dd5c7fb42ac3bc35"
   },
   "notes": [
-    "Башня сумерек • 500 этажей и 30 видов противников",
-    "Босс каждые 10 этажей, чекпоинт каждые 20",
-    "16 шахт с отдельными рудами",
-    "6 водоёмов и коллекция улова",
+    "Оружейная • 48 предметов со своими рецептами",
+    "30 трофеев боссов Башни сумерек",
+    "Две редкости • 25% на усиленный предмет",
+    "Рыбалка, шахты, ферма и бой дают материалы",
     "Рунный стол и заточка до +12"
   ],
   "files": [
@@ -132,12 +132,28 @@
       "title": "Born in Chaos"
     },
     {
+      "path": "mods/cloth-config-15.0.166-neoforge.jar",
+      "asset": "cloth-config-15.0.166-neoforge.jar",
+      "size": 1164704,
+      "sha256": "a9e5a11956b9e1600a7a11565987e2903cf20ef1208554c2daf8e6bba73c130f",
+      "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/hKRoaPL6/cloth-config-15.0.166-neoforge.jar",
+      "title": "Cloth Config API"
+    },
+    {
       "path": "mods/curios-neoforge-9.6.1+1.21.1.jar",
       "asset": "curios-neoforge-9.6.1+1.21.1.jar",
       "size": 411934,
       "sha256": "84188457b9ef22e74113f1856fca7ffeb1195445627bfdf976f2e3006f0f3f5b",
       "url": "https://cdn.modrinth.com/data/vvuO3ImH/versions/8lywiRts/curios-neoforge-9.6.1%2B1.21.1.jar",
       "title": "Curios API"
+    },
+    {
+      "path": "mods/epic-knights-1.21.1-neoforge-10.17.jar",
+      "asset": "epic-knights-1.21.1-neoforge-10.17.jar",
+      "size": 2818926,
+      "sha256": "4ee72a5d58f926f0d34a0c6add8a011b27e3a150f45da3212feeb0c02fcab09b",
+      "url": "https://cdn.modrinth.com/data/L6jvzao4/versions/Pzhaw0LB/epic-knights-1.21.1-neoforge-10.17.jar",
+      "title": "Epic Knights: Shields Armor and Weapons"
     },
     {
       "path": "mods/ferritecore-7.0.2-neoforge.jar",
@@ -221,8 +237,8 @@
     {
       "path": "mods/serv_forge-1.0.0.jar",
       "asset": "serv_forge-1.0.0.jar",
-      "size": 26966,
-      "sha256": "c11707c721685328fdf9825e67360c4f6c282f3ea7f57232e10d7ddfb45eaa0a",
+      "size": 26977,
+      "sha256": "2875d62f4120d1b47a2f8bb13ee74c010b6ce75d92ef1ab698eeade85fc1e775",
       "title": "Кузница"
     },
     {
@@ -249,15 +265,15 @@
     {
       "path": "mods/serv_skills-1.0.0.jar",
       "asset": "serv_skills-1.0.0.jar",
-      "size": 53380,
-      "sha256": "ccaec7be3e9777bdecdd934331ccc2269cd5c233f4974368854ca71c702fe5b5",
+      "size": 53438,
+      "sha256": "2f77dbff867fc3f4b6c767ef9088b39f7bdeb70d8dc567ae7db161973fa8dc93",
       "title": "Навыки"
     },
     {
       "path": "mods/serv_stats-1.0.0.jar",
       "asset": "serv_stats-1.0.0.jar",
-      "size": 38937,
-      "sha256": "b7b62a16a08745dfa45e47d859f1b6bd367f50b06ead7f19b1ee43548a1059f5",
+      "size": 82122,
+      "sha256": "79f31efd5b49296798f5483934f3eeaf8f81936bb2287f4a1a67410821daa0d3",
       "title": "Характеристики"
     },
     {
@@ -270,16 +286,24 @@
     {
       "path": "mods/serv_ui-1.0.0.jar",
       "asset": "serv_ui-1.0.0.jar",
-      "size": 9550135,
-      "sha256": "593b8656617d42ab63397d5d86b12e7a870bc5455b4c0db03d253bd70af7cb78",
+      "size": 9550127,
+      "sha256": "3fbe48dd6b2cea6f48254a6677fc3aa08a15087300d2e2eac18e873a08e3759c",
       "title": "Игровое меню"
     },
     {
       "path": "mods/servlib-1.0.0.jar",
       "asset": "servlib-1.0.0.jar",
-      "size": 30967,
-      "sha256": "063c8c85e4f00e93645d35de013d644232c2847b0e8cc10252b600095ce02858",
+      "size": 40162,
+      "sha256": "9a2f26eb28cdf612a2137d54a63976284468a609e34841f5737677b95de8a036",
       "title": "Библиотека SERV"
+    },
+    {
+      "path": "mods/simplymore-forge-1.2.3.jar",
+      "asset": "simplymore-forge-1.2.3.jar",
+      "size": 1620816,
+      "sha256": "c6456bcfa47e00cbbc6bf95403062d61e150f6b36d7c89a496087b7ab45834d4",
+      "url": "https://cdn.modrinth.com/data/zhpyD8Y0/versions/bVBS14OK/simplymore-forge-1.2.3.jar",
+      "title": "Simply More"
     },
     {
       "path": "mods/simplyswords-neoforge-1.70.2-1.21.1.jar",
@@ -296,6 +320,14 @@
       "sha256": "7acd7af2ef75ec883a6872c17494ead65e38025151eb08a1d60e36d34377f403",
       "url": "https://cdn.modrinth.com/data/AANobbMI/versions/Pb3OXVqC/sodium-neoforge-0.6.13%2Bmc1.21.1.jar",
       "title": "Sodium"
+    },
+    {
+      "path": "mods/spartan-weaponry-reborn-3.1.0+mc1.21.1-neoforge.jar",
+      "asset": "spartan-weaponry-reborn-3.1.0+mc1.21.1-neoforge.jar",
+      "size": 2409651,
+      "sha256": "72d98c5633be58680615c7395fdf3e101e830603417ee555e38db1740ebf18e8",
+      "url": "https://cdn.modrinth.com/data/Ol439igP/versions/ks7jeEc4/spartan-weaponry-reborn-3.1.0%2Bmc1.21.1-neoforge.jar",
+      "title": "Spartan Weaponry Reborn"
     }
   ]
 }
