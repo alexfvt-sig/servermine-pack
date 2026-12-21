@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "1.2.0",
-  "tag": "v1.2.0",
+  "version": "1.2.1",
+  "tag": "v1.2.1",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "launcher": {
@@ -272,8 +272,8 @@
     {
       "path": "mods/serv_stats-1.0.0.jar",
       "asset": "serv_stats-1.0.0.jar",
-      "size": 82122,
-      "sha256": "79f31efd5b49296798f5483934f3eeaf8f81936bb2287f4a1a67410821daa0d3",
+      "size": 82625,
+      "sha256": "5fb3a78efadc14c85020294ce6d32fbaddf39ed20c8b14559b3ea3fa337f8b3f",
       "title": "Характеристики"
     },
     {
