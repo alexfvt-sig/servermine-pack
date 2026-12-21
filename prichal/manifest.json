@@ -1,20 +1,19 @@
 {
   "schema": 1,
-  "version": "1.3.2",
-  "tag": "v1.3.2",
+  "version": "1.4.0",
+  "tag": "v1.4.0",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "launcher": {
-    "version": "1.1.1",
-    "size": 12158464,
-    "sha256": "64ce59c8b2af7878def2e019d75d28ccde92352eb1f9ca2c92ac85278295b03a"
+    "version": "1.2.0",
+    "size": 12156928,
+    "sha256": "053f1090f94da49a442d72ca2299b18a9f57074569b3ae03fee478b258bd887e"
   },
   "notes": [
-    "Изумрудный разлом • световые нити",
-    "На спавне посмотри вверх над аркой шахт",
-    "Импульсы бегут по нитям к концам лучей",
-    "Древо навыков • 68 талантов, 12 ключевых",
-    "Поиск по названию и эффекту • Ctrl+F"
+    "Коллекции • открой меню и нажми 0",
+    "Руды, рыбы, урожай и трофеи за бой",
+    "Создавай питомцев, инструменты и оружие",
+    "Адрес Причала закреплён в лаунчере"
   ],
   "files": [
     {
@@ -230,8 +229,8 @@
     {
       "path": "mods/serv_fishing-1.0.0.jar",
       "asset": "serv_fishing-1.0.0.jar",
-      "size": 106496,
-      "sha256": "823f7287d66a50e2b9e03460515f6931aaeca15c72f20bf196ca07a3c3bb0001",
+      "size": 106484,
+      "sha256": "ba17f45008ad2664bb69a36cca440f2799bd4c8cd973714e00b3d7f91ba49774",
       "title": "Рыбалка"
     },
     {
@@ -258,22 +257,22 @@
     {
       "path": "mods/serv_pets-1.0.0.jar",
       "asset": "serv_pets-1.0.0.jar",
-      "size": 15795,
-      "sha256": "a63c08cf7a96a011383a86f669267aeca97d059144daed7311e773a0b890d333",
+      "size": 14854,
+      "sha256": "3f53fd43407c8aa64824d82acbdfa3659148b30f2f83e220835d53f059686756",
       "title": "Питомцы"
     },
     {
       "path": "mods/serv_skills-1.0.0.jar",
       "asset": "serv_skills-1.0.0.jar",
-      "size": 54047,
-      "sha256": "d03a36692c93f6fabaf97304b77f41083aadd12f5511df0da8defe97563898d9",
+      "size": 54168,
+      "sha256": "1151aed83fe07dc8ec4a79e52d6633226a14e50047c65e2ee8be2c5126bcc80d",
       "title": "Навыки"
     },
     {
       "path": "mods/serv_stats-1.0.0.jar",
       "asset": "serv_stats-1.0.0.jar",
-      "size": 82625,
-      "sha256": "5fb3a78efadc14c85020294ce6d32fbaddf39ed20c8b14559b3ea3fa337f8b3f",
+      "size": 83828,
+      "sha256": "2197b7ddb38349c4cf007cb0530718f693ab5f8934c02437c13c4177aad39097",
       "title": "Характеристики"
     },
     {
@@ -286,15 +285,15 @@
     {
       "path": "mods/serv_ui-1.0.0.jar",
       "asset": "serv_ui-1.0.0.jar",
-      "size": 10675136,
-      "sha256": "59ffd55c5bd14af304b764e54395a97e36389f69c185e87c200d3c8e16bd37fb",
+      "size": 10693578,
+      "sha256": "4ca10da5a1d776d07e49c06afc5dfe9f86386c8fe19648d9d35560cafab3833f",
       "title": "Игровое меню"
     },
     {
       "path": "mods/servlib-1.0.0.jar",
       "asset": "servlib-1.0.0.jar",
-      "size": 49585,
-      "sha256": "e360371a2c064571b9e795b29b088902dfdd0a89a4330a49cf258a0871756d43",
+      "size": 60375,
+      "sha256": "bff1a5e2e344a6e0d1ea3db7c671918e3901d1997331391e08ceaa18688afcaa",
       "title": "Библиотека SERV"
     },
     {
