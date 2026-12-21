@@ -5,9 +5,9 @@
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "launcher": {
-    "version": "1.1.0",
-    "size": 12154368,
-    "sha256": "d7e88a174830187d11a5b3eeda4a502b58f5c57a7cdf8b23dd5c7fb42ac3bc35"
+    "version": "1.1.1",
+    "size": 12158464,
+    "sha256": "64ce59c8b2af7878def2e019d75d28ccde92352eb1f9ca2c92ac85278295b03a"
   },
   "notes": [
     "Изумрудный разлом • световые нити",
