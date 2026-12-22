@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "1.6.5",
-  "tag": "v1.6.5",
+  "version": "1.7.0",
+  "tag": "v1.7.0",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "launcher": {
@@ -10,9 +10,9 @@
     "sha256": "053f1090f94da49a442d72ca2299b18a9f57074569b3ae03fee478b258bd887e"
   },
   "notes": [
-    "Первые шаги — три коротких задания для новичков",
-    "Создай кирку «Уголёк I» и получи удочку",
-    "Зелёный контур платины в шахте XVI темнеет вместе с камнем"
+    "Чёрно-зелёное меню, боковая навигация и цифры урона",
+    "Предметы без износа. Риск заточки сохранён",
+    "Страж глубин с личной добычей и 16 обновлённых шахт"
   ],
   "files": [
     {
@@ -276,8 +276,8 @@
     {
       "path": "mods/serv_fishing-1.0.0.jar",
       "asset": "serv_fishing-1.0.0.jar",
-      "size": 106894,
-      "sha256": "f1c52e03dbddfc76c38127dfd92be1352731f9db53979b766d7aff0d82ccf935",
+      "size": 114493,
+      "sha256": "31635a4ccd15df6f8e8469535ac914aa9fb4f7047d16e65e6972500240549c57",
       "title": "Рыбалка"
     },
     {
@@ -290,8 +290,8 @@
     {
       "path": "mods/serv_mineshop-1.0.0.jar",
       "asset": "serv_mineshop-1.0.0.jar",
-      "size": 157784,
-      "sha256": "a0e7aa9670ae861df9095a182a78ec3dc522dadf39fc3dc078cf0222b3f1d204",
+      "size": 283197,
+      "sha256": "70a73192acfb24f50fbade8679b777f9caca64dbe3156154253af4469cb5a054",
       "title": "Шахты"
     },
     {
@@ -318,8 +318,8 @@
     {
       "path": "mods/serv_stats-1.0.0.jar",
       "asset": "serv_stats-1.0.0.jar",
-      "size": 196770,
-      "sha256": "a52b063937f461fbf57db0b48d615cfb52df5f9fc8e8821c266c822bc89d0545",
+      "size": 197340,
+      "sha256": "19e25cfb7f2ba3822d7bd3dfa21305485dd175f2046d7082fe60fb69152adda1",
       "title": "Характеристики"
     },
     {
@@ -332,15 +332,15 @@
     {
       "path": "mods/serv_ui-1.0.0.jar",
       "asset": "serv_ui-1.0.0.jar",
-      "size": 11804035,
-      "sha256": "107588059eb8d6fa275418f2f74d778f8a6ea26d48efc107dacae21dc6258e28",
+      "size": 11859450,
+      "sha256": "937c130c79a035965aed90a00089f537b0b1cfcee4c84c6c3212b5b52cd4e93c",
       "title": "Игровое меню"
     },
     {
       "path": "mods/servlib-1.0.0.jar",
       "asset": "servlib-1.0.0.jar",
-      "size": 76322,
-      "sha256": "6c52804cfde1a8f9535a4f88196a9bbe6170b2896a0e91946dd7eb5c7a516ef5",
+      "size": 76314,
+      "sha256": "94d353254afcfb2dfc20eedbdfdd6335750ee5c1ab6bc60b1dfa6a9c349497cc",
       "title": "Библиотека SERV"
     },
     {
