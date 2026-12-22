@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "1.8.0",
-  "tag": "v1.8.0",
+  "version": "1.8.1",
+  "tag": "v1.8.1",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "launcher": {
@@ -332,8 +332,8 @@
     {
       "path": "mods/serv_ui-1.0.0.jar",
       "asset": "serv_ui-1.0.0.jar",
-      "size": 11927955,
-      "sha256": "537913d4586490b25251c38b2a6ea781b57f07850c4cd306c3f41b81a69d2438",
+      "size": 11928046,
+      "sha256": "3cbbad0fcc0805cafab65043ef8a5dcdf0a1e657a17390573ebe2d498fb48f68",
       "title": "Игровое меню"
     },
     {
