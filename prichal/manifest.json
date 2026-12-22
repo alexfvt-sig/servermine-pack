@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "1.5.0",
-  "tag": "v1.5.0",
+  "version": "1.6.0",
+  "tag": "v1.6.0",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "launcher": {
@@ -10,10 +10,10 @@
     "sha256": "053f1090f94da49a442d72ca2299b18a9f57074569b3ae03fee478b258bd887e"
   },
   "notes": [
-    "Коллекции • 68 ресурсов и 487 рецептов",
-    "80 кирок и 30 удочек в меню M → 0",
-    "По 444 очка на каждую ветку навыков",
-    "Новые зоны открываются за уровень и золото"
+    "80 разных кирок для 16 шахт",
+    "Сравни скорость в M → 0 → Руды → Все кирки",
+    "Скорость зависит от силы кирки и глубины",
+    "Прежние кирки, руны и заточка сохраняются"
   ],
   "files": [
     {
@@ -89,6 +89,30 @@
       "sha256": "371956d0c2e3b56729ee93b955e936875d210e372fe734cdb74326d89ef79875",
       "url": "https://cdn.modrinth.com/data/46KJle7n/versions/PsPYpoCC/L_Ender%27s%20Cataclysm%201.21.1-3.33.jar",
       "title": "L_Ender's Cataclysm"
+    },
+    {
+      "path": "mods/LibX-1.21.1-6.0.9.jar",
+      "asset": "LibX-1.21.1-6.0.9.jar",
+      "size": 1259776,
+      "sha256": "c19b085cf70dbdb5e17ba8530de0e5e1b08b0d6f2c8282b719d75fd31254b2ca",
+      "url": "https://cdn.modrinth.com/data/qEH6GYul/versions/CLe8cTHs/LibX-1.21.1-6.0.9.jar",
+      "title": "LibX"
+    },
+    {
+      "path": "mods/Many_More_Ores_2.0_Full_Release-NeoForge-1.21.1.jar",
+      "asset": "Many_More_Ores_2.0_Full_Release-NeoForge-1.21.1.jar",
+      "size": 1350695,
+      "sha256": "a1cb9dec442871f996242213c21d182090ba527493f35ea6e60466a643164219",
+      "url": "https://cdn.modrinth.com/data/ZHcFB1CA/versions/ATu4laxg/%5B1.21.1%20ONLY%5D_Many_More_Ores_2.0_Full_Release-NeoForge.jar",
+      "title": "Many More Ores"
+    },
+    {
+      "path": "mods/MoreVanillaTools-21.1.3.jar",
+      "asset": "MoreVanillaTools-21.1.3.jar",
+      "size": 215660,
+      "sha256": "558f7596c19cb1def07b9eb13dbfe1aae0bb7e9878f8e399774e521a62186213",
+      "url": "https://cdn.modrinth.com/data/HJphSXip/versions/p88CQ9cg/MoreVanillaTools-21.1.3.jar",
+      "title": "MoreVanillaTools"
     },
     {
       "path": "mods/SimplyTooltips-neoforge-0.1.5.jar",
@@ -203,12 +227,36 @@
       "title": "Lionfish-API"
     },
     {
+      "path": "mods/many_more_ores_and_crafts-NeoForge-1.21.1-1.1.2.jar",
+      "asset": "many_more_ores_and_crafts-NeoForge-1.21.1-1.1.2.jar",
+      "size": 516390,
+      "sha256": "a8ca947fff1edbf3006176bcae097fd842ca901a26e8bfe8ad2d5b2d6bbe86f8",
+      "url": "https://cdn.modrinth.com/data/6kAZrZHA/versions/Ai3xBhul/many_more_ores_and_crafts-NeoForge-1.21.1-1.1.2.jar",
+      "title": "Many More Ores and Crafts"
+    },
+    {
       "path": "mods/mezz_config-1.21.1-neoforge-0.7.6-standalone.jar",
       "asset": "mezz_config-1.21.1-neoforge-0.7.6-standalone.jar",
       "size": 347841,
       "sha256": "f84cc83e968e7b7afd024eff0d2281249a81c0d7940554f3499188648f92d5b5",
       "url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/SRjy4ICI/mezz_config-1.21.1-neoforge-0.7.6-standalone.jar",
       "title": "MezzConfig"
+    },
+    {
+      "path": "mods/more_pickaxes-1.0.0-neoforge-1.21.1.jar",
+      "asset": "more_pickaxes-1.0.0-neoforge-1.21.1.jar",
+      "size": 8563112,
+      "sha256": "c302cad8b25a5b5d40a9c9287c88aea5e787331fd51d6422a884523faf7ac430",
+      "url": "https://cdn.modrinth.com/data/sUie3geu/versions/Uvsit8Vr/more_pickaxes-1.0.0-neoforge-1.21.1.jar",
+      "title": "Mores Pickaxes"
+    },
+    {
+      "path": "mods/more_tools-0.0.6b-neoforge-1.21.1.jar",
+      "asset": "more_tools-0.0.6b-neoforge-1.21.1.jar",
+      "size": 411219,
+      "sha256": "d1b2781f7cba7d7eabd7bc62d28858c8c0fadb0a3b621f28f49954371182888f",
+      "url": "https://cdn.modrinth.com/data/fosxH7h1/versions/nFYbUJGm/more_tools-0.0.6b-neoforge-1.21.1.jar",
+      "title": "More Tools"
     },
     {
       "path": "mods/mowziesmobs-1.21.1-1.8.2.jar",
@@ -243,8 +291,8 @@
     {
       "path": "mods/serv_mineshop-1.0.0.jar",
       "asset": "serv_mineshop-1.0.0.jar",
-      "size": 148624,
-      "sha256": "d2e893b74bf8190855376135aa4c689bae9435e71dc875064e12123c47d0b14c",
+      "size": 148745,
+      "sha256": "31e297bc17dfa77aae9642c979dabf923eb533c49080932284c71a586adc7391",
       "title": "Шахты"
     },
     {
@@ -271,8 +319,8 @@
     {
       "path": "mods/serv_stats-1.0.0.jar",
       "asset": "serv_stats-1.0.0.jar",
-      "size": 83964,
-      "sha256": "cb796dca9f045ab067a4b1c05d87020bfa232ba5efba83e2ae3c1935a225f483",
+      "size": 110821,
+      "sha256": "2fd23c0701c7978152899e4efa4650f9f9fed3fd52ae043e92c1937e3a985a69",
       "title": "Характеристики"
     },
     {
@@ -285,15 +333,15 @@
     {
       "path": "mods/serv_ui-1.0.0.jar",
       "asset": "serv_ui-1.0.0.jar",
-      "size": 10701160,
-      "sha256": "aa007d3de30ee33f78ffd879d9152c2f444ff45e44dc066fe0ab0444a379c14a",
+      "size": 10702979,
+      "sha256": "0990188c86e4a2c7030613fd30d4b229d88bfcf2e9213e253ecc71fd5c65e2f4",
       "title": "Игровое меню"
     },
     {
       "path": "mods/servlib-1.0.0.jar",
       "asset": "servlib-1.0.0.jar",
-      "size": 75320,
-      "sha256": "5a35f3eb34d4f85e83ea8427acbb3e327b112a59c5d92ea36c74e15b747bcb1c",
+      "size": 76322,
+      "sha256": "6c52804cfde1a8f9535a4f88196a9bbe6170b2896a0e91946dd7eb5c7a516ef5",
       "title": "Библиотека SERV"
     },
     {
@@ -327,6 +375,14 @@
       "sha256": "72d98c5633be58680615c7395fdf3e101e830603417ee555e38db1740ebf18e8",
       "url": "https://cdn.modrinth.com/data/Ol439igP/versions/ks7jeEc4/spartan-weaponry-reborn-3.1.0%2Bmc1.21.1-neoforge.jar",
       "title": "Spartan Weaponry Reborn"
+    },
+    {
+      "path": "mods/ultimatepickaxes-1.0.27.jar",
+      "asset": "ultimatepickaxes-1.0.27.jar",
+      "size": 151433,
+      "sha256": "b4f8a719ce6b84d1f5e3cc7b2e75dd58fc5ed26d7c238090f348b26e9081ce53",
+      "url": "https://cdn.modrinth.com/data/dwWQ7RDK/versions/cYRoRX4z/ultimatepickaxes-1.0.27.jar",
+      "title": "Ultimate Pickaxes"
     }
   ]
 }
