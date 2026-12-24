@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "2.0.1",
-  "tag": "v2.0.1",
+  "version": "2.0.3",
+  "tag": "v2.0.3",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "launcher": {
@@ -10,10 +10,9 @@
     "sha256": "3a2948d7283d301920373645e1c8a00294de70ac95cae8a7ea70ac95cf48f479"
   },
   "notes": [
-    "Фабрика • 127 новых значков 16×16 для деталей, станков и миньонов",
-    "На каждом миньоне видно его ресурс",
-    "Лесоруб • дерево исчезает целиком и вырастает снова через 8–17 секунд",
-    "Награда за один блок с учётом удачи. Листва не даёт опыта и предметов."
+    "Базар • «Продать всё» с подтверждением. Оружие и инструменты сняты с продажи.",
+    "Новый баланс оружия, инструментов, комплектов брони, аксессуаров, рун и питомцев.",
+    "98 моделей островной фабрики. Схемы выхода на конвейерах и значки добычи у миньонов."
   ],
   "files": [
     {
@@ -277,15 +276,15 @@
     {
       "path": "mods/serv_fishing-1.0.0.jar",
       "asset": "serv_fishing-1.0.0.jar",
-      "size": 114589,
-      "sha256": "e2336c10b861ee6b890dc97b8cc575c32d00281b506e3776bea6bc9cba29f14b",
+      "size": 114639,
+      "sha256": "a2b733fd3694795f1a896e3f845b56665f2c263a8dfaff89e98603d3a4864d0d",
       "title": "Рыбалка"
     },
     {
       "path": "mods/serv_forge-1.0.0.jar",
       "asset": "serv_forge-1.0.0.jar",
-      "size": 26977,
-      "sha256": "2875d62f4120d1b47a2f8bb13ee74c010b6ce75d92ef1ab698eeade85fc1e775",
+      "size": 27884,
+      "sha256": "6ae5cdf4669eb9cd3862abb6ba9ac806f4d372890188b93859bcdfc1285df564",
       "title": "Кузница"
     },
     {
@@ -305,8 +304,8 @@
     {
       "path": "mods/serv_pets-1.0.0.jar",
       "asset": "serv_pets-1.0.0.jar",
-      "size": 14854,
-      "sha256": "3f53fd43407c8aa64824d82acbdfa3659148b30f2f83e220835d53f059686756",
+      "size": 14856,
+      "sha256": "466556a102ebd8cf395def252da9e243bab007c8ce835eff3be5d4eae1314de3",
       "title": "Питомцы"
     },
     {
@@ -319,29 +318,29 @@
     {
       "path": "mods/serv_stats-1.0.0.jar",
       "asset": "serv_stats-1.0.0.jar",
-      "size": 197345,
-      "sha256": "56278ad68455c6ccb4ed795c2ad47d42839adf605a2cf24fef113f8da27361ef",
+      "size": 198370,
+      "sha256": "e82685359e326a03e11600107abc37e67399c5213a259132a2cb42fe01459235",
       "title": "Характеристики"
     },
     {
       "path": "mods/serv_trade-1.0.0.jar",
       "asset": "serv_trade-1.0.0.jar",
-      "size": 21085,
-      "sha256": "c93e11f1931516f67a5778cc42882103b8a0d0317f76193b426ad4536026b1c6",
+      "size": 25492,
+      "sha256": "a1f8ebbaaa1ed09687b1411089a0ec37e6600e8675315401354b6f2bc3a38e4b",
       "title": "Торговля"
     },
     {
       "path": "mods/serv_ui-1.0.0.jar",
       "asset": "serv_ui-1.0.0.jar",
-      "size": 12314131,
-      "sha256": "93af5e436a553bdf5b53839cd6764b3885480126998ec69a4c4f2f7c6e542b27",
+      "size": 12335411,
+      "sha256": "8337a4f6d2903b683718123b7c61f2c0a49d7e31519211bb8d65bed20e91eb12",
       "title": "Игровое меню"
     },
     {
       "path": "mods/servlib-1.0.0.jar",
       "asset": "servlib-1.0.0.jar",
-      "size": 83729,
-      "sha256": "a408db3bc906d1eb634a388e8b3a507b5e4d9b983bd9ed609ba106ea13fb12ea",
+      "size": 83876,
+      "sha256": "f10a6c10fb3914eba8e1ac2fe648e7c1fc9b3a36d8fea52f3df860a39564876a",
       "title": "Библиотека SERV"
     },
     {
